@@ -7,3 +7,6 @@ hostdata/
 marker.txt
 __pycache__/
 .DS_Store
+
+# The solutions of the final project stay private
+final-project/answers/

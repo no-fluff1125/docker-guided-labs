@@ -35,7 +35,6 @@ docker compose up -d --build
 - You may change every file, except `check.sh`, `setup.sh` and `api/requirements.txt`.
 - The app must keep all its features: notes, search, statistics, export, help, the sample and the migration job.
 - The API keeps its memory limit of 200 MB.
-- The folder `answers` is for afterwards. Open it only when you've finished your report.
 
 ## Finish
 

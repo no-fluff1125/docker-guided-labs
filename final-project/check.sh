@@ -144,5 +144,5 @@ for n in "${!results[@]}"; do
   printf '%s\n' "${results[$n]}"
 done
 echo
-if [ "$FAILED" -eq 0 ]; then echo "  All 18 issues are solved. Finish REPORT.md, then compare it with answers/README.md. Well done!"; exit 0; fi
+if [ "$FAILED" -eq 0 ]; then echo "  All 18 issues are solved. Finish REPORT.md. Well done!"; exit 0; fi
 echo "  $PASSED of 18 issues solved."; exit 1
