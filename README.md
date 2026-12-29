@@ -4,6 +4,14 @@ Created by **Shoeb Shaikh**
 
 15 guided lessons and a final project. The lessons explain everything step by step, with real commands on your own Linux server.
 
+## Before you start
+
+**Prerequisites:** you should know the fundamentals of Linux and networking. For example, you can move between folders, edit a file and read file permissions, and you know what an IP address and a port are.
+
+**These are Docker labs.** They focus on Docker, and don't explain every Linux command or networking concept they use. If a command or a concept is new to you, ask an AI assistant or search online. For example, copy the command and ask: "What does each part of this command do?"
+
+## Get started
+
 **Start here:** [Lab 0: Set up your server](00-your-server/README.md)
 
 **Get the labs:** type this on your server. The lessons expect the folder to be called `docker-labs`:
