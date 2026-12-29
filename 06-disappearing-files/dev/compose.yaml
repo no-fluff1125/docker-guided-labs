@@ -1,0 +1,8 @@
+name: lab06-dev
+
+services:
+  app:
+    build: .
+    image: lab06-dev
+    volumes:
+      - ./app:/app

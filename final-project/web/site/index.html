@@ -1,0 +1,14 @@
+<!doctype html>
+<title>Team Notes</title>
+<h1>Team Notes</h1>
+<p>Environment: <b id="environment">loading...</b></p>
+<ul id="notes"><li>loading...</li></ul>
+<p><a href="/api/help">Help</a> · <a href="/api/sample">Download a sample</a></p>
+<script>
+  const show = (id, path, use) => fetch(path)
+    .then(r => r.ok ? r.json() : Promise.reject("error " + r.status))
+    .then(data => use(document.getElementById(id), data))
+    .catch(e => { document.getElementById(id).textContent = "Something went wrong: " + e; });
+  show("environment", "/api/info", (place, info) => { place.textContent = info.environment; });
+  show("notes", "/api/notes", (place, notes) => place.replaceChildren(...notes.map(n => Object.assign(document.createElement("li"), {textContent: n}))));
+</script>

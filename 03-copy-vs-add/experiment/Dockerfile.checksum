@@ -1,0 +1,4 @@
+FROM alpine:3
+# This checksum is wrong on purpose
+ADD --checksum=sha256:0000000000000000000000000000000000000000000000000000000000000000 http://127.0.0.1:8003/tool.tar.gz /files/
+CMD ["find", "/files", "-type", "f"]

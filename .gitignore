@@ -1,0 +1,9 @@
+# Made while working on the labs
+.lastyear
+.prepared
+secrets/
+hostdata/
+**/venv/
+marker.txt
+__pycache__/
+.DS_Store

@@ -1,0 +1,2 @@
+Team Notes shows the notes of the whole team.
+Use the search to find a note. The export saves all notes to a file.

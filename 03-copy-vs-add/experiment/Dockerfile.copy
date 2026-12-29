@@ -1,0 +1,3 @@
+FROM alpine:3
+COPY bundle.tar.gz /files/
+CMD ["find", "/files", "-type", "f"]

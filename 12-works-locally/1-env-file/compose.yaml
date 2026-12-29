@@ -1,0 +1,5 @@
+name: lab12-local
+services:
+  app:
+    image: lab12-app
+    env_file: prod.env

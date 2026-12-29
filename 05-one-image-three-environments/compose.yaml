@@ -1,0 +1,6 @@
+name: lab05
+
+services:
+  development:
+    build: .
+    image: lab05-app

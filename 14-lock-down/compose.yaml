@@ -1,0 +1,31 @@
+name: lab14
+
+services:
+  web:
+    image: nginx:alpine
+    privileged: true
+    ports:
+      - "8014:80"
+    volumes:
+      - ./site:/usr/share/nginx/html
+    networks:
+      - frontend
+      - backend
+
+  api:
+    image: python:3.11-slim
+    init: true
+    command: ["python", "-m", "http.server", "8000"]
+    networks:
+      - backend
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: lab-password
+    networks:
+      - backend
+
+networks:
+  frontend:
+  backend:
